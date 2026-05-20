@@ -1,5 +1,5 @@
 # SafeChild — IoT Car Seat Monitor
-This is a Project that I completed as a capstone for an intesive 400 hour IoT boot camp.
+This is a Project that I completed as a capstone for an intensive 400 hour IoT boot camp.
 
 A two-device IoT system that monitors a child's car seat buckle and alerts the parent if the child is left unattended. Built on the Particle P2 platform using Bluetooth Low Energy and MQTT cloud messaging.
 
